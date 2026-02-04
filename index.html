@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Animegram - A rede social definitiva para a comunidade otaku. Compartilhe, descubra e conecte-se com fãs de anime do mundo todo.">
+    <meta name="keywords" content="anime, manga, otaku, rede social, comunidade anime, lista de animes">
+    <meta name="author" content="Animegram">
+    <meta name="theme-color" content="#0a0a0f">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Animegram - Rede Social Anime">
+    <meta property="og:description" content="A comunidade definitiva para fãs de anime. Compartilhe, descubra e conecte-se.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    
+    <title>Animegram - Rede Social Anime</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-gradient"></div>
+        <div class="bg-particles" id="particles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🌸</span>
+                <span class="logo-text">Animegram</span>
+            </a>
+            
+            <div class="nav-links" id="navLinks">
+                <a href="#features" class="nav-link">Recursos</a>
+                <a href="#community" class="nav-link">Comunidade</a>
+                <a href="#anime-list" class="nav-link">Anime List</a>
+                <a href="#about" class="nav-link">Sobre</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="btn btn-ghost" id="loginBtn">Entrar</button>
+                <button class="btn btn-primary" id="signupBtn">
+                    <span>Criar Conta</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+            
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">✨</span>
+                <span>A Nova Era das Redes Sociais Otaku</span>
+            </div>
+            
+            <h1 class="hero-title">
+                <span class="title-line">Sua comunidade</span>
+                <span class="title-line gradient-text">anime favorita</span>
+                <span class="title-line">em um só lugar</span>
+            </h1>
+            
+            <p class="hero-description">
+                Feed cronológico, lista de animes integrada, reações temáticas e uma comunidade 
+                que realmente entende você. Chega de algoritmos escondendo seus artistas favoritos.
+            </p>
+            
+            <div class="hero-cta">
+                <button class="btn btn-primary btn-lg">
+                    <span>Começar Agora</span>
+                    <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+                <button class="btn btn-ghost btn-lg">
+                    <span class="play-icon">▶</span>
+                    <span>Ver Demo</span>
+                </button>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-value" data-count="15000">0</span>
+                    <span class="stat-label">Otakus</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value" data-count="50000">0</span>
+                    <span class="stat-label">Posts</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value" data-count="500">0</span>
+                    <span class="stat-label">Comunidades</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="phone-mockup">
+                <div class="phone-frame">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+                        <div class="app-header">
+                            <span class="app-logo">🌸</span>
+                            <span class="app-title">Feed</span>
+                            <div class="app-icons">
+                                <span>🔔</span>
+                                <span>✉️</span>
+                            </div>
+                        </div>
+                        <div class="feed-tabs">
+                            <span class="feed-tab active">Para Você</span>
+                            <span class="feed-tab">Seguindo</span>
+                            <span class="feed-tab">Listas</span>
+                        </div>
+                        <div class="feed-posts">
+                            <div class="feed-post">
+                                <div class="post-avatar"></div>
+                                <div class="post-content">
+                                    <div class="post-header">
+                                        <span class="post-name">@sakura_art</span>
+                                        <span class="post-badge">🎨</span>
+                                    </div>
+                                    <div class="post-image"></div>
+                                    <div class="post-reactions">
+                                        <span class="reaction">すごい! 234</span>
+                                        <span class="reaction">💬 45</span>
+                                        <span class="reaction">↗️</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="phone-glow"></div>
+            </div>
+            
+            <div class="floating-cards">
+                <div class="float-card card-1">
+                    <span class="card-emoji">すごい!</span>
+                    <span class="card-text">Sugoi!</span>
+                </div>
+                <div class="float-card card-2">
+                    <span class="card-emoji">何?!</span>
+                    <span class="card-text">Nani?!</span>
+                </div>
+                <div class="float-card card-3">
+                    <span class="card-emoji">可愛い</span>
+                    <span class="card-text">Kawaii!</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">✨ Recursos</span>
+                <h2 class="section-title">Tudo que você pediu,<br><span class="gradient-text">finalmente existe</span></h2>
+                <p class="section-description">
+                    Ouvimos as reclamações da comunidade sobre outras redes e criamos algo diferente.
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card feature-main">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Anime List Integrado</h3>
+                    <p class="feature-description">
+                        Chega de alternar entre apps. Sua lista de assistindo, completos e planejados 
+                        direto no perfil. Descubra pessoas com gosto parecido automaticamente.
+                    </p>
+                    <div class="feature-preview">
+                        <div class="anime-list-preview">
+                            <div class="anime-item">
+                                <div class="anime-cover"></div>
+                                <div class="anime-info">
+                                    <span class="anime-title">Frieren</span>
+                                    <span class="anime-progress">12/28</span>
+                                </div>
+                                <span class="anime-status watching">Assistindo</span>
+                            </div>
+                            <div class="anime-item">
+                                <div class="anime-cover c2"></div>
+                                <div class="anime-info">
+                                    <span class="anime-title">Bocchi the Rock!</span>
+                                    <span class="anime-progress">12/12</span>
+                                </div>
+                                <span class="anime-status completed">Completo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 class="feature-title">Feed Cronológico</h3>
+                    <p class="feature-description">
+                        Sem algoritmo escondendo posts. Veja tudo de quem você segue, na ordem que foi postado.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3 class="feature-title">Artistas em Primeiro</h3>
+                    <p class="feature-description">
+                        Monetização justa, sem shadowban. Seus fan arts chegam a quem te segue.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎉</div>
+                    <h3 class="feature-title">Reações Temáticas</h3>
+                    <p class="feature-description">
+                        Sugoi! Nani?! Kawaii! Reações que a comunidade realmente usa.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3 class="feature-title">Watch Parties</h3>
+                    <p class="feature-description">
+                        Assista junto com amigos em tempo real. Chat sincronizado com o episódio.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🛒</div>
+                    <h3 class="feature-title">Marketplace Otaku</h3>
+                    <p class="feature-description">
+                        Compre e venda figures, mangás e merchandise com segurança.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="community" id="community">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-badge">💫 Comunidade</span>
+                <h2 class="section-title">Encontre sua<br><span class="gradient-text">tribo otaku</span></h2>
+            </div>
+            
+            <div class="community-showcase">
+                <div class="community-cards">
+                    <div class="community-card">
+                        <div class="cc-banner banner-1"></div>
+                        <div class="cc-content">
+                            <div class="cc-avatar">🗡️</div>
+                            <h4 class="cc-name">Shonen Lovers</h4>
+                            <p class="cc-members">12.5k membros</p>
+                            <div class="cc-tags">
+                                <span>Naruto</span>
+                                <span>One Piece</span>
+                                <span>JJK</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="community-card featured">
+                        <div class="cc-banner banner-2"></div>
+                        <div class="cc-content">
+                            <div class="cc-avatar">🎨</div>
+                            <h4 class="cc-name">Fan Art Brasil</h4>
+                            <p class="cc-members">28.3k membros</p>
+                            <div class="cc-tags">
+                                <span>Digital Art</span>
+                                <span>Tradicional</span>
+                                <span>Commissions</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="community-card">
+                        <div class="cc-banner banner-3"></div>
+                        <div class="cc-content">
+                            <div class="cc-avatar">🌸</div>
+                            <h4 class="cc-name">Slice of Life</h4>
+                            <p class="cc-members">8.7k membros</p>
+                            <div class="cc-tags">
+                                <span>Wholesome</span>
+                                <span>Iyashikei</span>
+                                <span>CGDCT</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anime List Section -->
+    <section class="anime-list-section" id="anime-list">
+        <div class="section-container">
+            <div class="als-content">
+                <div class="als-text">
+                    <span class="section-badge">📚 Anime List</span>
+                    <h2 class="section-title">Sua lista de animes,<br><span class="gradient-text">social como nunca</span></h2>
+                    <p class="section-description">
+                        Acompanhe o que você está assistindo. Veja o que seus amigos estão maratonando. 
+                        Receba recomendações baseadas no seu gosto real, não em algoritmos opacos.
+                    </p>
+                    
+                    <ul class="als-features">
+                        <li>
+                            <span class="check">✓</span>
+                            <span>Importe do MyAnimeList ou AniList</span>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <span>Status: Assistindo, Completo, Planejado, Dropado</span>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <span>Notas e reviews visíveis no feed</span>
+                        </li>
+                        <li>
+                            <span class="check">✓</span>
+                            <span>Match de compatibilidade com outros usuários</span>
+                        </li>
+                    </ul>
+                    
+                    <button class="btn btn-primary">
+                        <span>Criar Minha Lista</span>
+                    </button>
+                </div>
+                
+                <div class="als-visual">
+                    <div class="als-card">
+                        <div class="als-header">
+                            <span class="als-avatar">👤</span>
+                            <div class="als-user">
+                                <span class="als-name">@seu_perfil</span>
+                                <span class="als-stats">142 animes • 89% match</span>
+                            </div>
+                        </div>
+                        <div class="als-tabs">
+                            <span class="als-tab active">Assistindo (8)</span>
+                            <span class="als-tab">Completos (89)</span>
+                            <span class="als-tab">Planejados (45)</span>
+                        </div>
+                        <div class="als-list">
+                            <div class="als-anime">
+                                <div class="als-cover"></div>
+                                <div class="als-info">
+                                    <span class="als-title">Solo Leveling</span>
+                                    <div class="als-progress-bar">
+                                        <div class="als-progress" style="width: 75%"></div>
+                                    </div>
+                                    <span class="als-ep">9/12 episódios</span>
+                                </div>
+                                <span class="als-score">⭐ 9.2</span>
+                            </div>
+                            <div class="als-anime">
+                                <div class="als-cover c2"></div>
+                                <div class="als-info">
+                                    <span class="als-title">Dandadan</span>
+                                    <div class="als-progress-bar">
+                                        <div class="als-progress" style="width: 50%"></div>
+                                    </div>
+                                    <span class="als-ep">6/12 episódios</span>
+                                </div>
+                                <span class="als-score">⭐ 8.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="section-container">
+            <div class="cta-card">
+                <div class="cta-bg"></div>
+                <div class="cta-content">
+                    <h2 class="cta-title">Pronto para fazer parte?</h2>
+                    <p class="cta-description">
+                        Junte-se a milhares de otakus que já estão curtindo uma rede social 
+                        feita para a comunidade, pela comunidade.
+                    </p>
+                    <div class="cta-actions">
+                        <button class="btn btn-white btn-lg">
+                            <span>Criar Conta Grátis</span>
+                        </button>
+                        <span class="cta-note">Sem anúncios invasivos. Sem algoritmo escondendo seu conteúdo.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="about">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-icon">🌸</span>
+                        <span class="logo-text">Animegram</span>
+                    </a>
+                    <p class="footer-tagline">A rede social que a comunidade otaku merece.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                        <a href="#" class="social-link" aria-label="Discord">💬</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Produto</h4>
+                        <a href="#">Recursos</a>
+                        <a href="#">Roadmap</a>
+                        <a href="#">Changelog</a>
+                        <a href="#">Preços</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Comunidade</h4>
+                        <a href="#">Discord</a>
+                        <a href="#">Blog</a>
+                        <a href="#">Eventos</a>
+                        <a href="#">Parceiros</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Suporte</h4>
+                        <a href="#">Central de Ajuda</a>
+                        <a href="#">Contato</a>
+                        <a href="#">Status</a>
+                        <a href="#">API</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="#">Termos</a>
+                        <a href="#">Privacidade</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">Licenças</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Animegram. Feito com 💜 para otakus.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
